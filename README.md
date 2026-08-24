@@ -29,7 +29,7 @@
 
 ### Installation Guide
 
-1. **Download the ZIP Archive**: Click the green **Code** button at the top right of this GitHub repository page and select **Download ZIP**.
+1. **Download the ZIP Archive**: Click the green **Code** button at the top right of this GitHub repository page and select **Download ZIP** and rename this file to "2default.ocmod.zip".
 2. Log into your OpenCart Admin panel.
 3. Navigate to **Extensions > Extension Installer** (**Дополнения > Установка дополнений**).
 4. Click **Upload** and select the downloaded `.zip` file.
@@ -61,7 +61,7 @@
 
 ### Инструкция по установке
 
-1. **Скачайте ZIP-архив**: Нажмите зеленую кнопку **Code** в верхней правой части этой страницы репозитория GitHub и выберите **Download ZIP**.
+1. **Скачайте ZIP-архив**: Нажмите зеленую кнопку **Code** в верхней правой части этой страницы репозитория GitHub и выберите **Download ZIP** и переименуете скачанный архив в "2defaul.ocmod.zip".
 2. Зайдите в панель управления OpenCart.
 3. Перейдите в раздел **Дополнения > Установка дополнений** (**Extensions > Extension Installer**).
 4. Нажмите кнопку **Загрузить** и выберите скачанный `.zip` архив.
