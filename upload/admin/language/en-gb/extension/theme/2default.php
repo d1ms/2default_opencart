@@ -16,6 +16,9 @@ $_['text_color']                       = 'Colors';
 $_['text_color_brand']                 = 'Brand & Accents';
 $_['text_color_surfaces']              = 'Surfaces & Borders';
 $_['text_color_typography']            = 'Typography & Icons';
+$_['text_ads']                         = 'Recommended for you';
+$_['text_ads_support']                 = 'This theme is distributed for free — please support the author by purchasing their other extensions.';
+$_['text_ads_close']                   = 'Dismiss';
 
 // Entry
 $_['entry_status']                     = 'Status';
