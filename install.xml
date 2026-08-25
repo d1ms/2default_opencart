@@ -305,4 +305,23 @@ $_['text_hero'] = 'Промо-блоки';]]></add>
 ]]></add>
     </operation>
   </file>
+  <!-- Twig include supports -->
+  <file path="system/library/template/twig.php">
+    <operation>
+      <search index="0"><![CDATA[$loader = new \Twig\Loader\ArrayLoader(array($filename . '.twig' => $code));]]></search>
+      <add position="replace"><![CDATA[
+		$array_loader = new \Twig\Loader\ArrayLoader(array(
+			$filename . '.twig' => $code
+		));
+
+		$file_loader = new \Twig\Loader\FilesystemLoader(DIR_TEMPLATE);
+
+		$loader = new \Twig\Loader\ChainLoader(array(
+			$array_loader,
+			$file_loader
+		));
+	  ]]></add>
+    </operation>
+  </file>
+  
 </modification>
